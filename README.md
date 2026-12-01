@@ -1,0 +1,1 @@
+# The-African-High-School-Research-Journal-Platform
