@@ -5,8 +5,7 @@ A GitHub-ready Streamlit application for an AI-supported high school research jo
 **Founder / Author / Main Builder:** Kavya Kaushal Shah  
 **Advisor / Mentor:** Dr. Qingyang Xiao
 
-- **Live Streamlit application:** https://african-high-school-journal-platform.streamlit.app/
-- **GitHub repository:** https://github.com/qxiao2ub/African-High-School-Journal-Platform
+
 
 ![Streamlit UI preview](docs/STREAMLIT_UI_PREVIEW.png)
 
